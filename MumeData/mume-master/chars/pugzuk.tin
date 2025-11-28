@@ -1,0 +1,27 @@
+#var {bag} {pack}
+
+#alias {g} {
+  #if { "%0" == "" } {
+    cast 'shocking grasp' $target; #echo {cast 'shocking grasp' $target}
+  };
+  #else {
+    cast 'shocking grasp' %0; #echo {cast 'shocking grasp' %0}
+  };
+}
+
+#alias {h} {
+  #if { "%0" == "" } {
+    cast 'harm' $target; #echo {cast 'harm' $target}
+  };
+  #else {
+    cast 'harm' %0; #echo {cast 'harm' %0}
+  };
+}
+
+#alias {^.$} {bash $target; #echo {bash $target}}
+
+#alias {str} {remove ring; get topaz-ring $bag; wear topaz-ring; put ring $bag; use topaz-ring}
+
+#alias {pipe} {get pipe all; wield pipe; rest; smoke pipe; st; wield cweapon; put pipe pack }
+#alias {cloak} { remove grisly-fur; get cloak pack; wear cloak; put grisly-fur pack }
+#alias {fur} { remove cloak; get grisly-fur pack; wear grisly-fur; put cloak pack }

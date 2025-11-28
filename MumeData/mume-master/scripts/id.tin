@@ -1,0 +1,21 @@
+#var id {};
+#var id_key;
+
+#alias {id} { #var {id[%1]} {%2}; }
+#alias {ids} {#var id; }
+
+#alias {clearids} {
+  #var id {};
+  #echo {<f05A5DA>ID keys have been cleared.<099>};
+  #send {\n};
+}
+
+#action {Its magical key is '%w'.} {
+  #var {id_key} {%1};
+  #echo {<f05A5DA>\$id_key<099> set to: <f05A5DA>$id_key<099>}
+}
+
+#alias find {
+  #if { "%0" == "" } { #echo {<f05A5DA>Find requires an ID key.<099>}; };
+  #else { cast n 'locate' $id[%1]; #echo {cast n 'locate' $id[%1]} };
+}

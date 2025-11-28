@@ -1,0 +1,24 @@
+#read scripts/blind.tin
+
+#alias {g} {
+  #if { "%0" == "" } {
+    cast 'smother' $target; #echo {cast 'smother' $target}
+  };
+  #else {
+    cast 'smother' %0; #echo {cast 'smother' %0}
+  };
+}
+
+#alias {h} {
+  #if { "%0" == "" } {
+    cast 'harm' $target; #echo {cast 'harm' $target}
+  };
+  #else {
+    cast 'harm' %0; #echo {cast 'harm' %0}
+  };
+}
+
+#var {bag} {pack}
+
+#alias {^.$} {shoot $target; #echo {shoot $target}}
+#alias {reload} {get all.bolt $bag; put all.bolt case}

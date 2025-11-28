@@ -1,0 +1,320 @@
+#nop green:   f8AC364
+#nop red:        ff7768e
+#nop orange: ffca878
+#nop purple:  fbb9af7
+#nop yellow:  fE5C890
+
+#nop Equipment State
+#highlight {(flawless)} {<f2ac3de>}
+#highlight {(well-maintained)} {<f73daca>}
+#highlight {(satisfactory)} {<f73daca>}
+#highlight {(used)} {<f73daca>}
+#highlight {(worn)} {<f6E78A4>}
+#highlight {(neglected)} {<f6E78A4>}
+#highlight {(marred)} {<f6E78A4>}
+#highlight {(unavailing)} {<f6E78A4>}
+#highlight {(deteriorating)} {<f6E78A4>}
+#highlight {(worn out)} {<f6E78A4>}
+
+#nop Legendary Items  - fE5C890
+#highlight {a soft pair of padded boots} {<f9B6CF3>}
+#highlight {a wooden ring} {<f9B6CF3>}
+#highlight {a pitch-black robe} {<f9B6CF3>}
+#highlight {a pure white robe} {<f9B6CF3>}
+#highlight {a grey tunic} {<f9B6CF3>}
+#highlight {a finely woven hood} {<f9B6CF3>}
+#highlight {a frayed tunic} {<f9B6CF3>}
+#highlight {a tainted grey hood} {<f9B6CF3>}
+#highlight {a smelly piece of worm hide} {<f9B6CF3>}
+
+#nop Artifacts + God-Tier Items  - red: ff7768e  yellow: fE5C890
+#highlight {the black sword} {<fE5C890>}
+#highlight {the Dragonhelm} {<fE5C890>}
+#highlight {the Morgul blade} {<fE5C890>}
+#highlight {a black runed sceptre} {<fE5C890>}
+#highlight {a strange black helmet} {<fE5C890>}
+#highlight {the fine silvery morningstar} {<fE5C890>}
+#highlight {the black sheath} {<fE5C890>}
+#highlight {the great black scimitar} {<fE5C890>}
+#highlight {a crown of bones} {<fE5C890>}
+#highlight {the black buckler} {<fE5C890>}
+#highlight {a dark curved sword} {<fE5C890>}
+#highlight {the Axe of Durin} {<fE5C890>}
+#highlight {the broad Elven blade} {<fE5C890>}
+#highlight {the slender Elven sword} {<fE5C890>}
+#highlight {the Elven shortsword with a runic inscription} {<fE5C890>}
+#highlight {the polished Elven shortsword} {<fE5C890>}
+#highlight {the gleaming broadsword} {<fE5C890>}
+#highlight {the silvery broadsword} {<fE5C890>}
+#highlight {the Hammer of Belegost} {<fE5C890>}
+#highlight {the huge, black mace} {<fE5C890>}
+#highlight {a large visored helmet} {<fE5C890>}
+
+#nop Focus
+#highlight {a metal-shod staff} {<fcfc9c2>}
+#highlight {a staff inlaid with gems} {<fcfc9c2>}
+#highlight {an ancient, jewelled helmet} {<fcfc9c2>}
+#highlight {a sapphire ring} {<fcfc9c2>}
+#highlight {a small crystal phial} {<fcfc9c2>}
+#highlight {an iron sapphire ring} {<fcfc9c2>}
+#highlight {a ruby sapphire ring} {<fcfc9c2>}
+#highlight {a banded sapphire ring} {<fcfc9c2>}
+#highlight {a large, shimmering pearl} {<fcfc9c2>}
+#highlight {a bejewelled oak staff} {<fcfc9c2>}
+#highlight {a reinforced oak staff} {<fcfc9c2>}
+
+#nop Spell Save Items
+#highlight {an old length of iron chain} {<ffca878>}
+#highlight {a necklace} {<ffca878>}
+#highlight {an icy ring} {<ffca878>}
+#highlight {a root ring} {<ffca878>}
+#highlight {a coarse dusky robe} {<ffca878>}
+#highlight {a lightning-shaped pendant} {<ffca878>}
+
+#nop Power Weapons (f4c82e5)
+#highlight {an ornate, steel-shafted warhammer} {<f59A0EB>}
+#highlight {a darkened orkish axe} {<f59A0EB>} 
+#highlight {a mighty dwarven axe} {<f59A0EB>}
+#highlight {an ashen blade} {<f59A0EB>}
+#highlight {an ornamented sabre} {<f59A0EB>}
+#highlight {a fell blade} {<f59A0EB>}
+
+#nop Important Gear
+#highlight {a Dúnadan blade} {<fbb9af7>}
+#highlight {a massive dwarven waraxe} {<fbb9af7>}
+#highlight {a nimble blade} {<fbb9af7>}
+#highlight {a black runed dagger} {<fbb9af7>} 
+#highlight {a blackened spear} {<fbb9af7>} 
+#highlight {a burnished hewing-spear} {<fbb9af7>}
+#highlight {a great warsword} {<fbb9af7>}
+#highlight {a narrow runed awlpike} {<fbb9af7>}
+#highlight {an elven hunting-spear} {<fbb9af7>}
+#highlight {a steel-tipped spear} {<fbb9af7>}
+#highlight {a defiled dwarven shield} {<fbb9af7>}
+#highlight {an ancient dwarven shield} {<fbb9af7>}
+#highlight {an ebony tunic} {<fbb9af7>}
+#highlight {a pale blue stone} {<fbb9af7>}
+#highlight {a deep blue stone} {<fbb9af7>}
+#highlight {a copper ring} {<fbb9af7>}
+#highlight {a mithril circlet} {<fbb9af7>}
+#highlight {a twisted crown} {<fbb9af7>}
+#highlight {a slim silvery wristband} {<fbb9af7>}
+#highlight {a black metal wristband} {<fbb9af7>}
+#highlight {an archaic copper wristband} {<fbb9af7>}
+#highlight {a tarnished copper wristband} {<fbb9af7>}
+#highlight {a black-thorned wristband} {<fbb9af7>}
+#highlight {a wide silvery wristband} {<fbb9af7>}
+#highlight {a supple pair of leather gloves} {<fbb9af7>}
+#highlight {a tainted grey cloak} {<fbb9af7>} 
+#highlight {a gleaming belt} {<fbb9af7>}
+#highlight {a golden belt} {<fbb9af7>}
+#highlight {a belt of fell hide} {<fbb9af7>}
+#highlight {an elven longbow} {<fbb9af7>}
+
+#nop Good Gear
+#highlight {a battle axe} {<f7aa2f7>}
+#highlight {an elven dagger} {<f7aa2f7>}
+#highlight {a double edged eket} {<f7aa2f7>}
+#highlight {a steel claymore} {<f7aa2f7>}
+#highlight {an engraved warhammer} {<f7aa2f7>}
+#highlight {a slender dagger} {<f7aa2f7>}
+#highlight {a ceremonial dagger} {<f7aa2f7>}
+#highlight {an enruned robe} {<f7aa2f7>}
+#highlight {a wightblade} {<f7aa2f7>}
+#highlight {an engraved broadsword} {<f7aa2f7>}
+#highlight {a war mattock} {<f7aa2f7>}
+#highlight {a ragged, blackened cloak} {<f7aa2f7>}
+#highlight {a roughly stitched cloak} {<f7aa2f7>}
+#highlight {a russet cloak} {<f7aa2f7>}
+#highlight {a forest green cloak} {<f7aa2f7>}
+#highlight {a black cape} {<f7aa2f7>}
+#highlight {a bright red amulet} {<f7aa2f7>}
+#highlight {a bejewelled shield} {<f7aa2f7>}
+#highlight {a tower shield} {<f7aa2f7>}
+#highlight {a leaf-embossed shield} {<f7aa2f7>}
+#highlight {a spiked horsehide buckler} {<f7aa2f7>}
+#highlight {a broad silver belt} {<f7aa2f7>}
+#highlight {a red ruby} {<f7aa2f7>}
+#highlight {a golden ruby ring} {<f7aa2f7>}
+#highlight {a golden garnet ring} {<f7aa2f7>}
+#highlight {a golden emerald ring} {<f7aa2f7>}
+#highlight {a blackened dwarven axe} {<f7aa2f7>}
+#highlight {a wicked Durbûk-hai axe} {<f7aa2f7>}
+#highlight {a steel-shafted mattock} {<f7aa2f7>}
+#highlight {a crossbow} {<f7aa2f7>}
+#highlight {a pair of black arm wrappings} {<f7aa2f7>}
+#highlight {a yew longbow} {<f7aa2f7>}
+#highlight {an embellished longbow} {<f7aa2f7>}
+#highlight {a laced quiver} {<f7aa2f7>}
+#highlight {a rough, large quiver} {<f7aa2f7>}
+#highlight {a sable pouch} {<f7aa2f7>}
+#highlight {a shining chain mail shirt} {<f7aa2f7>}
+#highlight {a shining pair of chain mail sleeves} {<f7aa2f7>}
+#highlight {a shining pair of chain mail leggings} {<f7aa2f7>}
+#highlight {a shining breastplate} {<fB8D5FF>}
+#highlight {a shining pair of vambraces} {<fB8D5FF>}
+#highlight {a shining pair of greaves} {<fB8D5FF>}
+#highlight {an iron ring} {<f7aa2f7>}
+#highlight {a banded ring} {<f7aa2f7>}
+#highlight {an ancient ruby ring} {<f7aa2f7>}
+#highlight {a golden topaz ring} {<f7aa2f7>}
+#highlight {a black amulet} {<f7aa2f7>}
+#highlight {a smoky obsidian amulet} {<f7aa2f7>}
+#highlight {a scorched, grisly fur} {<f7aa2f7>}
+#highlight {an imposing, golden mantle} {<f7aa2f7>}
+#highlight {an archer's wrist guard} {<f7aa2f7>}
+#highlight {a bowman's arm guard} {<f7aa2f7>}
+#highlight {a fine grey cloak} {<f7aa2f7>}
+#highlight {a black, hooded cloak} {<f7aa2f7>}
+#highlight {a soot-black bear hide} {<f7aa2f7>}
+#highlight {an enhanced herbal kit} {<f7aa2f7>}
+#highlight {a strange set of lock picks} {<f7aa2f7>}
+#highlight {a black horn shortbow} {<f7aa2f7>}
+#highlight {a white chain mail coif} {<fc6c9cD>}
+#highlight {a white chain mail jerkin} {<fc6c9cD>}
+#highlight {a pair of white chain mail sleeves} {<fc6c9cD>}
+#highlight {a pair of white chain mail leggings} {<fc6c9cD>}
+#highlight {a silvan satchel} {<f7aa2f7>}
+
+#nop Usable Items
+#highlight {a pale blue stone} {<fE46EBF>}
+#highlight {a golden quartzite ring} {<fE46EBF>}
+#highlight {a crude orkish horn} {<fE46EBF>}
+#highlight {a small elven bag} {<fE46EBF>}
+#highlight {a lambent amulet} {<fE46EBF>}
+#highlight {an opaque amulet} {<fE46EBF>}
+#highlight {a rough wooden horn} {<fE46EBF>}
+
+
+#nop Poisons
+#highlight {a green stinking vial} {<f8AC364>}
+#highlight {a dark violet vial} {<f8AC364>}
+#highlight {a dirty reddish vial} {<f8AC364>}
+#highlight {a mildew covered vial} {<f8AC364>}
+#highlight {a foetid green vial} {<f8AC364>}
+
+#nop Poison Ingr
+#highlight {a sickly green mushroom} {<f8AC364>}
+#highlight {%w sickly green mushrooms} {<f8AC364>}
+#highlight {a bright red mushroom} {<f8AC364>}
+#highlight {%w bright red mushrooms} {<f8AC364>}
+#highlight {a grey fluid-sack} {<f8AC364>}
+#highlight {%w grey fluid-sacks} {<f8AC364>}
+#highlight {a small fluid-sack} {<f8AC364>}
+#highlight {%w small fluid-sacks} {<f8AC364>}
+#highlight {a short, moist tail} {<f8AC364>}
+#highlight {%w short, moist tails} {<f8AC364>}
+#highlight {some short, black fur} {<f8AC364>}
+#highlight {%w piles of short, black fur} {<f8AC364>}
+#highlight {a few inkberries} {<f8AC364>}
+#highlight {%w piles of inkberries} {<f8AC364>}
+#highlight {a hemlock plant} {<f8AC364>}
+#highlight {%w hemlock plants} {<f8AC364>}
+#highlight {a long, sticky bit of flesh} {<f8AC364>}
+#highlight {%w long, sticky bits of flesh} {<f8AC364>}
+
+#nop Draughts
+#highlight {a flask of orkish draught} {<ff7768e>}
+#highlight {%w flasks of orkish draught} {<ff7768e>}
+#highlight {a small metal flask} {<ff7768e>}
+#highlight {%w small metal flasks} {<ff7768e>}
+#highlight {a scorched leather flask} {<ff7768e>}
+#highlight {%w scorched leather flasks} {<ff7768e>}
+
+#nop Orc + Dark Draught Ingr
+#highlight {a black, corrupted flower} {<fE5C890>}
+#highlight {%w black, corrupted flowers} {<fE5C890>}
+#highlight {a handful of narrow leaves} {<fE5C890>}
+#highlight {%w handfuls of narrow leaves} {<fE5C890>}
+#highlight {a vial of preserved blood} {<fE5C890>}
+#highlight {%w vials of preserved blood} {<fE5C890>}
+#highlight {%w-%w vials of preserved blood} {<fE5C890>}
+
+# nop Herb cols <fcfc9c2>
+
+#nop Scrolls
+#highlight {an icy ring} {<fff9e64>}
+#highlight {a root ring} {<fff9e64>}
+#highlight {a %w scroll} {<fff9e64>}
+#highlight {an %w scroll} {<fff9e64>}
+#highlight {%w %w scrolls} {<fff9e64>}
+#highlight {a %w %w scroll} {<fff9e64>}
+#highlight {%w %w %W scrolls} {<fff9e64>}
+#highlight {a twisted rock fragment} {<fff9e64>}
+#highlight {%w twisted rock fragments} {<fff9e64>}
+#highlight {a softly glowing green cup} {<fff9e64>}
+#highlight {%w softly glowing green cups} {<fff9e64>}
+#highlight {a small pouch} {<ffca878>}
+#highlight {%w small pouches} {<ffca878>}
+
+#nop Spells
+#highlight {- armour} {<f9ece6a>}
+#highlight {- shield} {<f9ece6a>}
+#highlight {- detect magic} {<f9ece6a>}
+#highlight {- breath of briskness} {<f9ece6a>}
+#highlight {- sense-life} {<f9ece6a>}
+#highlight {- strength} {<f9ece6a>}
+#highlight {- shroud} {<f9ece6a>}
+#highlight {- sanctuary} {<f9ece6a>}
+#highlight {- shadow-veil} {<f9ece6a>}
+#highlight {- shadow-link} {<f9ece6a>}
+
+#nop Spells Down
+#highlight {^Your magical shield wears off.} {<ff7768e>}
+#highlight {^You feel less protected.} {<ff7768e>}
+
+#nop Glows
+#highlight {it glows blue} {<f2ac3de>}
+#highlight {(blue aura)} {<f2ac3de>}
+#highlight {^Traces %1 white tones %2} {<f2ac3de>}
+#highlight {[blue]} {<f2ac3de>}
+#highlight {(glowing)} {<f2ac3de>}
+
+#nop Auras
+#highlight {it glows red} {<ff7768e>}
+#highlight {(red aura)} {<ff7768e>}
+#highlight {^Traces %1 red tones %2} {<ff7768e>}
+#highlight {^You failed to control %1} {<ff7768e>}
+
+#nop Bad Effects
+#highlight {^You have been blinded!} {<ff7768e>}
+#highlight {^You suddenly notice %1} {<ff7768e>}
+#highlight {^You feel a hidden presence.} {<ff7768e>}
+#highlight {^You feel weaker.} {<ff7768e>}
+#highlight {^You failed to control an %1.} {<ff7768e>}
+
+#nop Poisoned!
+#highlight {^Your body turns numb as the poison speeds to your brain!} {reverse <fb06> bold b white}
+#highlight {^You suddenly feel a terrible headache!} {reverse <fb06> bold b white}
+#highlight {^The venom enters your body!} {reverse <fb06> bold b white}
+#highlight {^A hot flush overwhelms your brain and makes you dizzy.} {reverse <fb06> bold b white}
+#highlight {^The drowsiness completely overwhelms you.} {reverse <fb06> bold b white}
+
+
+#nop Item Effects
+#highlight {some sort of liquid is smeared on it} {<f8AC364>}
+#highlight {it has a soft glowing aura} {<fc9d2f6>}
+#highlight {it emits a faint humming sound} {<fc9d2f6>}
+#highlight {The opal in your staff shimmers with dark hues.} {<f9e71f3>}
+#highlight {A shimmering golden aura briefly surrounds you.} {<ffdad01>}
+
+#nop Notice
+#highlight {sleeping} {<fcfc9c2>}
+#highlight {sitting} {<fcfc9c2>}
+#highlight {The %1 blurs for a while.} {<ff7768e>}
+
+#nop Bash
+#highlight {%1 sprawling with a powerful bash.} {<fbb9af7>}
+#highlight {%1 seems to have recovered %2 senses.} {<fff9e64>}
+
+
+#nop special
+#highlight {A pair of tiny eyes gleam at you from the shadows.} {<fc9d2f6>}
+
+#nop fleeing
+#highlight {You flee west.} {reverse white bold}
+#highlight {You flee east.} {reverse white bold}
+#highlight {You flee north.} {reverse white bold}
+#highlight {You flee south.} {reverse white bold}
+#highlight {You flee up.} {reverse white bold}
+#highlight {You flee down.} {reverse white bold}

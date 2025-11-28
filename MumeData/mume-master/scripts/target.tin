@@ -1,0 +1,57 @@
+#var {target} {*man*}
+#var {mount}  {pony}
+
+#alias {tar} { setTarget %0 }
+#alias {ta} { setTarget %0 }
+#alias {tb} { setTarget *bear* }
+#alias {td} { setTarget *dwarf* }
+#alias {te} { setTarget *elf* }
+#alias {th} { setTarget *hobbit* }
+#alias {tm} { setTarget *man* }
+#alias {to} { setTarget *orc* }
+#alias {tl} { setTarget *troll* }
+
+#alias {setTarget} {
+  #if {"%1" == ""} {
+    #echo {<f05A5DA>\$target<099> set to: <f05A5DA>$target<099>}
+  } {
+    #var {target} {%0};
+    #echo {<f05A5DA>\$target<099> set to: <f05A5DA>$target<099>}
+  };
+  #nop sideInfo;
+}
+
+#alias {de} {
+  label dead;
+  setTarget dead
+}
+#alias {kt} { kill $target; #echo {kill $target} }
+
+#alias {setMount} {
+  #if {"%1" == ""} {
+    #echo {<f05A5DA>\$mount<099> set to: <f05A5DA>$mount<099>}
+  } {
+    #var {mount} {%0};
+    #echo {<f05A5DA>\$mount<099> set to: <f05A5DA>$mount<099>}
+  };
+  #nop sideInfo;
+}
+
+#alias {mo} { setMount %0 }
+#alias {wm} { where $mount; #echo {where $mount} }
+#alias {tt} { track $mount; #echo {track $mount} }
+#alias {wt} { where $mount; #echo {where $mount} }
+
+#alias {mt} {
+  #var {mount} {$target};
+  #echo {<f05A5DA>\$mount<099> set to: <f05A5DA>$mount<099>}
+}
+
+#alias {k} {
+  #if { "%0" == "" } {
+    kill $target; #echo {kill $target}
+  };
+  #else {
+    kill %0; #echo {kill %0}
+  };
+}

@@ -1,0 +1,87 @@
+#message {ACTIONS} {OFF}
+#message {ALIASES} {OFF}
+#message {CLASSES} {OFF}
+#message {DELAYS} {OFF}
+#message {EVENTS} {OFF}
+#message {FUNCTIONS} {OFF}
+#message {GAGS} {OFF}
+#message {HIGHLIGHTS} {OFF}
+#message {MACROS} {OFF}
+#message {PATHDIRS} {OFF}
+#message {PROMPTS} {OFF}
+#message {TABS} {OFF}
+#message {TICKERS} {OFF}
+#message {VARIABLES} {OFF}
+
+#CONFIG {AUTO TAB}  {5000}
+#CONFIG {BUFFER SIZE}  {10000}
+#CONFIG {CHARSET}  {UTF-8}
+#CONFIG {COLOR MODE}  {TRUE}
+#CONFIG {COLOR PATCH}  {OFF}
+#CONFIG {COMMAND COLOR}  {\e[0;37m}
+#CONFIG {COMMAND ECHO}  {ON}
+#CONFIG {CONVERT META} {OFF}
+#CONFIG {DEBUG TELNET} {OFF}
+#CONFIG {CONNECT RETRY}  {0.0}
+#CONFIG {HISTORY SIZE}  {1000}
+#CONFIG {LOG MODE}  {RAW}
+#CONFIG {MOUSE TRACKING}  {ON}
+#CONFIG {PACKET PATCH}  {AUTO OFF}
+#CONFIG {RANDOM SEED}  {3171945174}
+#CONFIG {REPEAT CHAR}  {!}
+#CONFIG {REPEAT ENTER}  {OFF}
+#CONFIG {SCREEN READER}  {OFF}
+#CONFIG {SCROLL LOCK}  {ON}
+#CONFIG {SPEEDWALK}  {OFF}
+#CONFIG {TAB WIDTH}  {2}
+#CONFIG {TELNET}  {ON}
+#CONFIG {TINTIN CHAR}  {#}
+#CONFIG {VERBATIM}  {OFF}
+#CONFIG {VERBATIM CHAR}  {\}
+#CONFIG {VERBOSE}  {OFF}
+#CONFIG {WORDWRAP}  {ON}
+
+#PATHDIR          {n}  {s}  {1}
+#PATHDIR          {e}  {w}  {2}
+#PATHDIR          {s}  {n}  {4}
+#PATHDIR          {w}  {e}  {8}
+#PATHDIR          {u}  {d}  {16}
+#PATHDIR          {d}  {u}  {32}
+
+#read scripts/mmapper.tin;
+#nop read scripts/gmcp.tin
+
+#event {PROGRAM START} {
+	#session {mume} {localhost} {4000};
+        #nop session {cf} {carrionfields.net} {4449};
+	
+	#read scripts/layout.tin;
+	#nop read scripts/rooms.tin;
+	#nop read scripts/xp.tin;
+	#nop read scripts/char.tin;
+	#read scripts/target.tin;
+	#read scripts/items.tin;
+	#read scripts/doors.tin;
+	#read scripts/locate.tin;
+	#read scripts/id.tin;
+	#read scripts/leader.tin;
+	#read scripts/spell-timers.tin;
+	#read scripts/highlights-dark.tin;
+	#read scripts/azra.tin;
+	#read subs/time.tin;
+	#read subs/keys.tin;
+	#read subs/lockpicks.tin;
+	#read subs/herbalkit.tin;
+	#read subs/herbs.tin;
+	#read scripts/herb-actions.tin;
+	#read hidden/ignore.tin;
+	#read scripts/macro.tin;
+	#read chars/sorath.tin;
+}
+
+#event {SESSION DISCONNECTED} {
+  #if {"%0" == "mume"} {
+    #gts;
+    #delay {1} {#end};
+  }
+}

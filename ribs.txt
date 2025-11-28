@@ -1,0 +1,40 @@
+------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+
+A smelly troll can teach you the skills below.
+
+Skill       Sessions  Knowledge  Difficulty  Advice
+-------------------------------------------------------------------------
+Awareness       1/11         5%  Normal      You really aren't suited
+Swim            3/ 3        49%  Very easy   You know as much as I do
+Track           0/27         0%  Normal      You really aren't suited
+Wilderness     15/27       116%  Normal      Learning more could help you
+
+------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+
+Crusher the huge troll can teach you the skills below.
+
+Skill               Sessions  Knowledge  Difficulty  Advice
+---------------------------------------------------------------------------------
+Bash                   11/40        75%  Hard        Easy to improve
+Cleaving weapons        0/23         0%  Normal      You could learn easily
+Concussion weapons      0/23         0%  Normal      You could learn easily
+Endurance               6/58        46%  Very hard   Easy to improve
+Kick                    0/23         0%  Normal      Not recommended to learn
+Parry                  12/23        68%  Normal      Learning more could help you
+Rescue                  0/ 8         0%  Easy        You could learn easily
+Slashing weapons        0/23         0%  Normal      You could learn easily
+Stabbing weapons        0/23         0%  Normal      You could learn easily
+Two-handed weapons     10/23        84%  Normal      Learning more could help you
+Unarmed combat          0/34         0%  Hard        You could learn easily
+
+------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------
+
+Clunker the clumsy troll can teach you the skills below.
+
+Skill   Sessions  Knowledge  Difficulty  Advice
+-----------------------------------------------------------------
+Escape      0/ 8         0%  Normal      Takes some time to learn
+Search      1/ 1        17%  Normal      You know as much as I do
